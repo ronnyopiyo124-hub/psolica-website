@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSOLICA LIMITED COMPANY - Premium Automotives & Motorcycles</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.4/GSAP.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/sunder-muthukumaran-fd6K_OFlnRA-unsplash.jpg" alt="PSOLICA Logo" class="logo-img">
+                <span class="logo-text">PSOLICA</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Animation -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-title">
+                Premium <span class="highlight">Automotives</span> & 
+                <span class="highlight">Motorcycles</span>
+            </h1>
+            <p class="hero-subtitle animate-subtitle">
+                Drive Your Dreams with PSOLICA LIMITED COMPANY - Kenya's Most Trusted Vehicle Dealer
+            </p>
+            <div class="hero-buttons animate-buttons">
+                <a href="products.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-car"></i> View Products
+                </a>
+                <a href="contact.html" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-phone"></i> Contact Us
+                </a>
+            </div>
+            <div class="hero-stats animate-stats">
+                <div class="stat-item">
+                    <i class="fas fa-car-side"></i>
+                    <h3 class="stat-number">500+</h3>
+                    <p class="stat-label">Vehicles Sold</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-motorcycle"></i>
+                    <h3 class="stat-number">300+</h3>
+                    <p class="stat-label">Motorcycles</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-smile"></i>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">Happy Customers</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-3d-container" id="hero-3d">
+            <!-- 3D motorcycle/car will be rendered here --><img src="images/peter-broomfield-m3m-lnR90uM-unsplash.jpg" alt="3D car animation" class="product-img">
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Products</span></h2>
+            <p class="section-subtitle">Check out our best-selling vehicles and motorcycles</p>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-tilt>
+                    <div class="product-image">
+                        <img src="images/shamees-cm-eAk8dX0TXAc-unsplash.jpg" alt="Toyota Prado" class="product-img">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Toyota Prado 2024</h3>
+                        <p class="product-category">SUV - Premium</p>
+                        <div class="product-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.5L Engine</span>
+                            <span><i class="fas fa-gas-pump"></i> Automatic</span>
+                            <span><i class="fas fa-users"></i> 7 Seats</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">KSh 4,500,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm view-product" data-product="toyota-prado">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-tilt>
+                    <div class="product-image">
+                        <img src="images/travis-dorrington-DB05j2xNPug-unsplash.jpg" alt="Honda Yamaha Motorcycle" class="product-img">
+                        <div class="product-badge new">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Honda Yamaha 300</h3>
+                        <p class="product-category">Motorcycle - Sport</p>
+                        <div class="product-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 300cc</span>
+                            <span><i class="fas fa-gas-pump"></i> Manual</span>
+                            <span><i class="fas fa-weight-hanging"></i> 150kg</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">KSh 185,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm view-product" data-product="honda-yamaha">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-tilt>
+                    <div class="product-image">
+                        <img src="images/alexis-amz-da-cruz-GfA_3_hLUNA-unsplash.jpg" alt="Mercedes Benz C-Class" class="product-img">
+                        <div class="product-badge">Hot Deal</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mercedes Benz C-Class</h3>
+                        <p class="product-category">Luxury Sedan</p>
+                        <div class="product-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 2.0L Turbo</span>
+                            <span><i class="fas fa-gas-pump"></i> Automatic</span>
+                            <span><i class="fas fa-users"></i> 5 Seats</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">KSh 3,800,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm view-product" data-product="mercedes-cclass">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-tilt>
+                    <div class="product-image">
+                        <img src="images/pairach-boriboonmee-Yq0JPlNqrIQ-unsplash.jpg" alt="Kawasaki Ninja" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Kawasaki Ninja 400</h3>
+                        <p class="product-category">Motorcycle - Racing</p>
+                        <div class="product-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 400cc</span>
+                            <span><i class="fas fa-gas-pump"></i> Manual</span>
+                            <span><i class="fas fa-bolt"></i> 140 HP</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">KSh 250,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm view-product" data-product="kawasaki-ninja">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-button">
+                <a href="products.html" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-list"></i> View All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose <span class="highlight">PSOLICA</span>?</h2>
+            <p class="section-subtitle">We deliver quality, reliability, and exceptional customer service</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="feature-title">Certified Quality</h3>
+                    <p class="feature-text">All vehicles undergo rigorous inspection and certification before sale</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3 class="feature-title">Best Prices</h3>
+                    <p class="feature-text">Competitive pricing with flexible payment plans and financing options</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Warranty Coverage</h3>
+                    <p class="feature-text">Comprehensive warranty on all vehicles for peace of mind</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="feature-title">Free Delivery</h3>
+                    <p class="feature-text">Nationwide delivery service available across Kenya</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">24/7 Support</h3>
+                    <p class="feature-text">Dedicated customer support team ready to assist you anytime</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="feature-title">After-Sales Service</h3>
+                    <p class="feature-text">Full maintenance and repair services at our certified workshops</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="services-preview">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Services</span></h2>
+            <p class="section-subtitle">Complete automotive solutions for every need</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/sten-rademaker-UZUzvJEvKnI-unsplash.jpg" alt="Vehicle Maintenance">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Vehicle Maintenance</h3>
+                        <p class="service-text">Professional servicing, repairs, and routine maintenance for all vehicle types</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/kate-ibragimova-bEGTsOCnHro-unsplash.jpg" alt="Financing">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Vehicle Financing</h3>
+                        <p class="service-text">Flexible payment plans and financing options with trusted partners</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/elias--lYi5Qg0xP0-unsplash.jpg" alt="Delivery">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Nationwide Delivery</h3>
+                        <p class="service-text">Safe and secure vehicle delivery across all Kenyan regions</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Blog Posts Section -->
+    <section class="blog-preview">
+        <div class="container">
+            <h2 class="section-title">Latest <span class="highlight">News</span></h2>
+            <p class="section-subtitle">Stay updated with automotive trends and company updates</p>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/shrawan-choudhary-c2kxNwDcPZo-unsplash.jpg" alt="New Toyota Models 2024">
+                        <div class="blog-date">
+                            <span class="date-day">15</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">New Toyota Models Arriving in Kenya 2024</h3>
+                        <p class="blog-excerpt">Discover the latest Toyota models coming to our showroom this month...</p>
+                        <a href="blog.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/anh-tr-n-pFq73TQlpvo-unsplash.jpg" alt="Motorcycle Safety Tips">
+                        <div class="blog-date">
+                            <span class="date-day">10</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">10 Essential Motorcycle Safety Tips</h3>
+                        <p class="blog-excerpt">Stay safe on the road with these crucial motorcycle riding tips...</p>
+                        <a href="blog.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/morgan-edwards-GygxO4kIQhY-unsplash.jpg" alt="PSOLICA Expansion">
+                        <div class="blog-date">
+                            <span class="date-day">05</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">PSOLICA Opens New Showroom in Nairobi</h3>
+                        <p class="blog-excerpt">We're expanding! Visit our new state-of-the-art showroom in Nairobi...</p>
+                        <a href="blog.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-button">
+                <a href="blog.html" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-newspaper"></i> View All Articles
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Customer <span class="highlight">Testimonials</span></h2>
+            <p class="section-subtitle">What our happy customers say about us</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="images/danny-ocean-ehUYU820lcA-unsplash.jpg" alt="John Kamau" class="customer-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="customer-name">John Kamau</h4>
+                            <p class="customer-role">Toyota Prado Owner</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"PSOLICA provided exceptional service! The Toyota Prado I bought is in perfect condition. Their team was professional throughout the entire process."</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="images/daria-pimkina-tYaccl19A3Q-unsplash.jpg" alt="Sarah Oraro" class="customer-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="customer-name">Sarah Oraro</h4>
+                            <p class="customer-role">Honda Yamaha Owner</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Best motorcycle dealer in Kenya! The Honda Yamaha 300 is amazing. Great prices and fast delivery. Highly recommend PSOLICA!"</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="images/hunters-race-MYbhN8KaaEc-unsplash.jpg" alt="Michael Ochieng" class="customer-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="customer-name">Michael Ochieng</h4>
+                            <p class="customer-role">Mercedes Benz Owner</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Outstanding customer service and quality vehicles. The financing options were flexible and the delivery was super fast. Thank you PSOLICA!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Drive Your Dream?</h2>
+                <p class="cta-text">Visit our showroom or contact us today to find the perfect vehicle for you</p>
+                <div class="cta-buttons">
+                    <a href="products.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-car"></i> Browse Products
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-phone"></i> Contact Us Now
+                    </a>
+                </div>
+            </div>
+            <div class="cta-3d">
+                <!-- 3D car animation -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="footer-title">PSOLICA LIMITED COMPANY</h3>
+                <p class="footer-text">Premium automotives and motorcycles dealer in Kenya. Quality vehicles, exceptional service.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Products</h4>
+                <ul class="footer-links">
+                    <li><a href="products.html">SUVs & 4x4</a></li>
+                    <li><a href="products.html">Sedans</a></li>
+                    <li><a href="products.html">Motorcycles</a></li>
+                    <li><a href="products.html">Luxury Vehicles</a></li>
+                    <li><a href="products.html">Commercial Vehicles</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-phone"></i> +254 790 959 156</li>
+                    <li><i class="fas fa-envelope"></i> info@psolica.co.ke</li>
+                    <li><i class="fas fa-clock"></i> Mon - Sat: 8AM - 6PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 PSOLICA LIMITED COMPANY. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
